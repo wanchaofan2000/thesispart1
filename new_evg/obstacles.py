@@ -3,7 +3,7 @@ import math
 from corner_plot import plot_obstacles_3d
 import matplotlib.pyplot as plt
 
-total_length = 720
+total_length = 920
 ob_length_low, ob_length_high = 30, 100
 def distance_between_boxes(box1, box2):
     # Calculate the center distance between two boxes (simplified as the distance between their centers)
@@ -65,12 +65,12 @@ def load_obstacles_from_file(filename):
 
 # 生成或加载障碍物
 if __name__ == '__main__':
-    filename = 'obstacles40.txt'
+    filename = 'obstacles80.txt'
 
-    obstacles = generate_obstacles(40, 14, 2)
+    obstacles = generate_obstacles(80, 14, 2)
     save_obstacles_to_file(obstacles, filename)
     print("障碍物已生成并保存到文件。")
-    obstacles = load_obstacles_from_file('obstacles40.txt')
+    obstacles = load_obstacles_from_file('obstacles80.txt')
     fig = plt.figure()
     ax = fig.add_subplot(111, projection='3d')
     ax.set_xlim([-5, total_length*1.2])
